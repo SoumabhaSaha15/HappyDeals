@@ -30,7 +30,7 @@ function EcommerceLanding() {
       originalPrice: 399,
       rating: 4.8,
       reviews: 124,
-      image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80',
+      image: './watch.jpg',
       badge: 'Trending',
       badgeIcon: <HiOutlineFire className="w-3 h-3" />
     },
@@ -41,7 +41,7 @@ function EcommerceLanding() {
       originalPrice: 199,
       rating: 4.9,
       reviews: 89,
-      image: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&q=80',
+      image: './airpod.jpg',
       badge: 'New',
       badgeIcon: <HiOutlineSparkles className="w-3 h-3" />
     },
@@ -52,7 +52,7 @@ function EcommerceLanding() {
       originalPrice: null,
       rating: 4.7,
       reviews: 203,
-      image: 'https://images.unsplash.com/photo-1627123424574-724758594e93?w=500&q=80',
+      image: './wallet.jpg',
       badge: null,
       badgeIcon: null
     },
@@ -63,7 +63,7 @@ function EcommerceLanding() {
       originalPrice: 249,
       rating: 4.6,
       reviews: 156,
-      image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80',
+      image: './bag.jpg',
       badge: 'Limited',
       badgeIcon: <IoFlashOutline className="w-3 h-3" />
     }
@@ -98,7 +98,7 @@ function EcommerceLanding() {
               <div className="w-10 h-10 bg-linear-to-br from-neutral-900 to-neutral-700 dark:from-white dark:to-neutral-300 rounded-lg flex items-center justify-center">
                 <RiShoppingCart2Line className="w-5 h-5 text-white dark:text-black" />
               </div>
-              <span className="text-xl font-bold tracking-tight">LUXE</span>
+              <span className="text-xl font-bold tracking-tight">HappyDeals</span>
             </div>
 
             {/* Desktop Navigation */}
@@ -342,7 +342,7 @@ function EcommerceLanding() {
                 <div className="w-8 h-8 bg-linear-to-br from-neutral-900 to-neutral-700 dark:from-white dark:to-neutral-300 rounded-lg flex items-center justify-center">
                   <RiShoppingCart2Line className="w-4 h-4 text-white dark:text-black" />
                 </div>
-                <span className="text-lg font-bold">LUXE</span>
+                <span className="text-lg font-bold">HappyDeals</span>
               </div>
               <p className="text-sm text-neutral-600 dark:text-neutral-400">
                 Premium essentials for the modern lifestyle.
@@ -381,7 +381,7 @@ function EcommerceLanding() {
           </div>
 
           <div className="pt-8 border-t border-neutral-200 dark:border-neutral-800 text-center text-sm text-neutral-600 dark:text-neutral-400">
-            <p>© 2024 LUXE. All rights reserved.</p>
+            <p>© 2024 HappyDeals. All rights reserved.</p>
           </div>
         </div>
       </footer>

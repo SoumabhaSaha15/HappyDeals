@@ -8,6 +8,7 @@ import { createRoot } from "react-dom/client"
 import { QueryClient } from "@tanstack/react-query";
 import { ThemeProvider } from "@/components/theme-provider"
 import { RouterProvider, createRouter } from "@tanstack/react-router";
+import { TooltipProvider } from "@/components/ui/tooltip";
 import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client";
 import { createAsyncStoragePersister } from "@tanstack/query-async-storage-persister";
 
@@ -38,7 +39,12 @@ createRoot(document.getElementById("root")!).render(
       client={queryClient}
       persistOptions={{ persister }}
     >
-      <ThemeProvider children={<RouterProvider router={router} />} />
+      <ThemeProvider children={
+        <TooltipProvider children={
+
+          <RouterProvider router={router} />
+        } />
+      } />
 
     </PersistQueryClientProvider>
   </StrictMode>
