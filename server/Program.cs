@@ -1,5 +1,4 @@
-using Carter;
-using Utils;
+global using Carter;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddCarter();
 builder.Services.AddOpenApi();
