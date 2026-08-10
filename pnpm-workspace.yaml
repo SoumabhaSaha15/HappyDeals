@@ -1,6 +1,49 @@
 minimumReleaseAgeExclude:
-  - '@base-ui/react@1.6.0'
-  - '@base-ui/utils@0.3.1'
-  - '@faker-js/faker@10.5.0'
-  - lucide-react@1.21.0
-  - mongoose@9.7.1
+  - "@base-ui/react@1.6.0"
+  - "@base-ui/utils@0.3.1"
+  - "@faker-js/faker@10.5.0"
+  - lucide-react@1.21.0 || 1.29.0 || 1.31.0
+  - mongoose@9.7.1 || 9.7.2
+  - "@biomejs/biome@2.5.1 || 2.5.3"
+  - "@biomejs/cli-darwin-arm64@2.5.1 || 2.5.3"
+  - "@biomejs/cli-darwin-x64@2.5.1 || 2.5.3"
+  - "@biomejs/cli-linux-arm64-musl@2.5.1 || 2.5.3"
+  - "@biomejs/cli-linux-arm64@2.5.1 || 2.5.3"
+  - "@biomejs/cli-linux-x64-musl@2.5.1 || 2.5.3"
+  - "@biomejs/cli-linux-x64@2.5.1 || 2.5.3"
+  - "@biomejs/cli-win32-arm64@2.5.1 || 2.5.3"
+  - "@biomejs/cli-win32-x64@2.5.1 || 2.5.3"
+  - "@vitejs/plugin-react@6.0.3"
+  - vite@8.1.0 || 8.2.1
+  - shadcn@4.12.0 || 4.16.2
+  - "@types/node@26.1.1"
+  - "@typescript/typescript-aix-ppc64@7.0.2"
+  - "@typescript/typescript-darwin-arm64@7.0.2"
+  - "@typescript/typescript-darwin-x64@7.0.2"
+  - "@typescript/typescript-freebsd-arm64@7.0.2"
+  - "@typescript/typescript-freebsd-x64@7.0.2"
+  - "@typescript/typescript-linux-arm64@7.0.2"
+  - "@typescript/typescript-linux-arm@7.0.2"
+  - "@typescript/typescript-linux-loong64@7.0.2"
+  - "@typescript/typescript-linux-mips64el@7.0.2"
+  - "@typescript/typescript-linux-ppc64@7.0.2"
+  - "@typescript/typescript-linux-riscv64@7.0.2"
+  - "@typescript/typescript-linux-s390x@7.0.2"
+  - "@typescript/typescript-linux-x64@7.0.2"
+  - "@typescript/typescript-netbsd-arm64@7.0.2"
+  - "@typescript/typescript-netbsd-x64@7.0.2"
+  - "@typescript/typescript-openbsd-arm64@7.0.2"
+  - "@typescript/typescript-openbsd-x64@7.0.2"
+  - "@typescript/typescript-sunos-x64@7.0.2"
+  - "@typescript/typescript-win32-arm64@7.0.2"
+  - "@typescript/typescript-win32-x64@7.0.2"
+  - typescript@7.0.2
+  - '@tanstack/router-cli@1.167.21 || 1.167.24 || 1.167.27'
+  - '@tanstack/router-generator@1.167.21 || 1.167.24 || 1.167.27'
+  - '@tanstack/router-plugin@1.168.22 || 1.168.26 || 1.168.29'
+  - '@tanstack/history@1.162.1'
+  - '@tanstack/router-core@1.171.18 || 1.171.21'
+
+allowBuilds:
+  esbuild: true
+  lightningcss: true

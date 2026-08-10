@@ -26,9 +26,9 @@ export function ThemeProvider({
   storageKey = "vite-ui-theme",
   ...props
 }: ThemeProviderProps) {
-  const [theme, setTheme] = useState<Theme>(
-    () => (localStorage.getItem(storageKey) as Theme) || defaultTheme
-  )
+  const [theme, setTheme] = useState(
+    (typeof window !== 'undefined' ? localStorage.getItem(storageKey) : null) || defaultTheme
+  );
 
   useEffect(() => {
     const root = window.document.documentElement
@@ -49,7 +49,7 @@ export function ThemeProvider({
   }, [theme])
 
   const value = {
-    theme,
+    theme: theme as Theme,
     setTheme: (theme: Theme) => {
       localStorage.setItem(storageKey, theme)
       setTheme(theme)
