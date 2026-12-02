@@ -1,0 +1,67 @@
+{
+	"version": 2,
+	"skills": {
+		"gsap-core": {
+			"source": "greensock/gsap-skills",
+			"commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+			"sourceType": "github",
+			"skillPath": "skills/gsap-core/SKILL.md",
+			"computedHash": "dfc8ba849fa8b81c8cc60964ee2a5fa8db4b2a2611801cf549a5b267b8284fa5"
+		},
+		"gsap-react": {
+			"source": "greensock/gsap-skills",
+			"commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+			"sourceType": "github",
+			"skillPath": "skills/gsap-react/SKILL.md",
+			"computedHash": "35fd08f2cbfc945f1a8cdd39e232882a19e27781a4043ee1bc71f65432f03389"
+		},
+		"gsap-tanstack-router": {
+			"source": "johnpolacek/animaxxing-skills",
+			"commit": "8ddf542ec239b018ba43ce0878842205c529b1c6",
+			"sourceType": "github",
+			"skillPath": "skills/gsap-tanstack-router/SKILL.md",
+			"computedHash": "9766fab5b3361892d32861018bfc8cc789ca131c2ae9b9d8e36b6c4b42dbccd5"
+		},
+		"gsap-utils": {
+			"source": "greensock/gsap-skills",
+			"commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+			"sourceType": "github",
+			"skillPath": "skills/gsap-utils/SKILL.md",
+			"computedHash": "d05b56284eea0118d481b8c673aff27cae66199282995bfe78315785f561002d"
+		},
+		"shadcn": {
+			"source": "shadcn/ui",
+			"sourceType": "github",
+			"skillPath": "skills/shadcn/SKILL.md",
+			"computedHash": "e5cffbeea5a955e9fed01abf759c0f2b020ec6095b60924ba7b7ccf60165cc43"
+		},
+		"tanstack-form": {
+			"source": "tanstack-skills/tanstack-skills",
+			"commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+			"sourceType": "github",
+			"skillPath": "plugins/tanstack-form/skills/tanstack-form/SKILL.md",
+			"computedHash": "430501f64ccd9122d446b9e4e411c143427bc5f0ce0f9d78a6eb8d2a056c3a6d"
+		},
+		"tanstack-query": {
+			"source": "tanstack-skills/tanstack-skills",
+			"commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+			"sourceType": "github",
+			"skillPath": "plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+			"computedHash": "b27696896a18acff7cb9099d753effb74bdf4b4339881f941fea4cca56abb1fa"
+		},
+		"tanstack-start": {
+			"source": "vercel-labs/json-render",
+			"commit": "372ae4f487d02bd2f591e94a84527de40f3938df",
+			"sourceType": "github",
+			"skillPath": "skills/tanstack-start/SKILL.md",
+			"computedHash": "689bbe0c34312dbef05584ea296604ba3ff910fda7269b4e3144a3baf9518901"
+		},
+		"tanstack-table": {
+			"source": "tanstack-skills/tanstack-skills",
+			"commit": "6f5521ecbdfbfa3d54d335eba6c8b4df0b804c03",
+			"sourceType": "github",
+			"skillPath": "plugins/tanstack-table/skills/tanstack-table/SKILL.md",
+			"computedHash": "235873fdbb88facf6b7df204a71b822e575e72cf3ce2c0628a0405b0d0db2620"
+		}
+	}
+}

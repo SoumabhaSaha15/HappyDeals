@@ -2,7 +2,7 @@ minimumReleaseAgeExclude:
   - "@base-ui/react@1.6.0"
   - "@base-ui/utils@0.3.1"
   - "@faker-js/faker@10.5.0"
-  - lucide-react@1.21.0 || 1.29.0 || 1.31.0
+  - lucide-react@1.21.0 || 1.29.0 || 1.31.0 || 1.57.0 || 1.85.0
   - mongoose@9.7.1 || 9.7.2
   - "@biomejs/biome@2.5.1 || 2.5.3"
   - "@biomejs/cli-darwin-arm64@2.5.1 || 2.5.3"
@@ -14,7 +14,7 @@ minimumReleaseAgeExclude:
   - "@biomejs/cli-win32-arm64@2.5.1 || 2.5.3"
   - "@biomejs/cli-win32-x64@2.5.1 || 2.5.3"
   - "@vitejs/plugin-react@6.0.3"
-  - vite@8.1.0 || 8.2.1
+  - vite@8.1.0 || 8.2.1 || 8.4.1
   - shadcn@4.12.0 || 4.16.2
   - "@types/node@26.1.1"
   - "@typescript/typescript-aix-ppc64@7.0.2"
@@ -38,12 +38,37 @@ minimumReleaseAgeExclude:
   - "@typescript/typescript-win32-arm64@7.0.2"
   - "@typescript/typescript-win32-x64@7.0.2"
   - typescript@7.0.2
-  - '@tanstack/router-cli@1.167.21 || 1.167.24 || 1.167.27'
-  - '@tanstack/router-generator@1.167.21 || 1.167.24 || 1.167.27'
-  - '@tanstack/router-plugin@1.168.22 || 1.168.26 || 1.168.29'
-  - '@tanstack/history@1.162.1'
-  - '@tanstack/router-core@1.171.18 || 1.171.21'
+  - "@tanstack/router-cli@1.167.21 || 1.167.24 || 1.167.27"
+  - "@tanstack/router-generator@1.167.21 || 1.167.24 || 1.167.27"
+  - "@tanstack/router-plugin@1.168.22 || 1.168.26 || 1.168.29"
+  - "@tanstack/history@1.162.1"
+  - "@tanstack/router-core@1.171.18 || 1.171.21"
+  - tailwind-merge@3.7.3
 
 allowBuilds:
   esbuild: true
   lightningcss: true
+
+permissions:
+  "@tanstack/devtools-vite":
+    skills: true
+  "@tanstack/match-sorter-utils":
+    skills: true
+  "@tanstack/react-router":
+    skills: [react-router, router-query]
+  "@tanstack/react-start":
+    skills: [react-start]
+  "@tanstack/react-table":
+    skills: [getting-started, table-state]
+  "@tanstack/router-plugin":
+    skills: true
+
+skills:
+  dirs:
+    - .agents/skills
+    - .claude/skills
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vite-plus: 1.8.0
+overrides:
+  vite@*: "catalog:"
